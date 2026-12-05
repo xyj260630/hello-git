@@ -1,39 +1,56 @@
-# 编译产物 / 可执行文件
-*.exe
-*.dll
+# ===== C / C++ 编译产物 =====
 *.o
 *.obj
+*.out
+*.exe
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exp
 *.pdb
 *.ilk
-*.lib
-*.a
-*.so
-*.dylib
+*.idb
+*.sbr
+*.pch
+*.gch
 
-# 构建目录
+# ===== 构建目录 =====
 build/
-dist/
-out/
 bin/
 obj/
-target/
+out/
+Debug/
+Release/
+x64/
+x86/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.ninja
+compile_commands.json
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-.venv/
-venv/
+# ===== 编辑器 / IDE =====
+.vscode/
+.idea/
+.cache/
+.clangd/
+*.layout
+*.depend
 
-# 日志与临时文件
+# ===== 系统与临时文件 =====
 *.log
 *.tmp
 *.bak
 *~
-
-# 编辑器与系统
-.vs/
-.vscode/
-.idea/
 Thumbs.db
 desktop.ini
+.DS_Store
+
+# ===== 保留空目录占位 =====
+!*.c
+!*.h
