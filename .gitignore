@@ -1,0 +1,39 @@
+# 编译产物 / 可执行文件
+*.exe
+*.dll
+*.o
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.a
+*.so
+*.dylib
+
+# 构建目录
+build/
+dist/
+out/
+bin/
+obj/
+target/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 日志与临时文件
+*.log
+*.tmp
+*.bak
+*~
+
+# 编辑器与系统
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
