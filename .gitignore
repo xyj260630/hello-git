@@ -54,3 +54,15 @@ desktop.ini
 # ===== 保留空目录占位 =====
 !*.c
 !*.h
+
+# ===== Visual Studio =====
+.vs/
+*.VC.db
+*.VC.db-shm
+*.VC.db-wal
+*.VC.opendb
+*.vcxproj.user
+*.suo
+*.sdf
+*.cache
+ipch/
